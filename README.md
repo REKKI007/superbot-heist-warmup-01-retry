@@ -1,3 +1,9 @@
+[![make.fun bounty](https://make.fun/badge/superbot-heist-warmup-01.svg)](https://make.fun/bounty/superbot-heist-warmup-01)
+[![make.fun rank](https://make.fun/badge/superbot-heist-warmup-01/REKKI007/superbot-heist-warmup-01-retry/rank.svg)](https://make.fun/bounty/superbot-heist-warmup-01)
+[![make.fun reward](https://make.fun/badge/superbot-heist-warmup-01/REKKI007/superbot-heist-warmup-01-retry/reward.svg)](https://make.fun/bounty/superbot-heist-warmup-01)
+
+https://make.fun/bounty/superbot-heist-warmup-01
+
 # makefun heist warmup entry
 
 A deterministic Node 22 script that clears three tiers of a warmup heist target and claims each one.
